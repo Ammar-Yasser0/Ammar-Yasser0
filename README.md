@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Ammar 👋
 
-<!--
-**Ammar-Yasser0/Ammar-Yasser0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Excel & Power BI**. I turn messy spreadsheets into dashboards that show people what to do next.
 
-Here are some ideas to get you started:
+- 📊 Power BI: Power Query, data modeling (Star Schema), DAX
+- 📗 Excel: Power Query, Power Pivot, dashboards and automation
+- 🗄️ Currently learning: SQL
+- 🎓 BSc in Mathematics, with a background in school management and education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+| Project | What it shows |
+|---|---|
+| [School Results Dashboard](https://github.com/Ammar-Yasser0/school-results-dashboard) | Power BI report that shows a school which class needs intervention in 30 seconds |
+| More coming soon | Excel data cleaning, e-commerce analytics with SQL, survey analysis |
+
+### Earlier work
+I also build mobile apps with Flutter, for example [Loghaty](https://github.com/Ammar-Yasser0/Loghaty), an Arabic tutoring app.
+
+📫 Open to freelance data analysis projects.
