@@ -11,9 +11,8 @@
 | Project | What it shows |
 |---|---|
 | [School Results Dashboard](https://github.com/Ammar-Yasser0/school-results-dashboard) | Power BI report that shows a school which class needs intervention in 30 seconds |
+| [Supermarket Sales Dashboard](https://github.com/Ammar-Yasser0/supermarket-sales-dashboard) | Power BI sales dashboard: best product lines, busiest days and hours, payment mix |
 | More coming soon | Excel data cleaning, e-commerce analytics with SQL, survey analysis |
 
 ### Earlier work
 I also build mobile apps with Flutter, for example [Loghaty](https://github.com/Ammar-Yasser0/Loghaty), an Arabic tutoring app.
-
-📫 Open to freelance data analysis projects.
